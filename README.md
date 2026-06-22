@@ -168,28 +168,6 @@ Then open the local URL shown in the terminal, usually:
 http://localhost:0000
 ```
 
-## Example Biomedical Datasets
-
-The app can be tested with public biomedical CSV datasets availables in data_samples such as:
-
-* Breast Cancer Wisconsin Diagnostic Dataset
-* UCI Heart Disease Dataset
-* Pima Indians Diabetes Dataset
-
-## Suggested Workflow
-
-1. Upload a CSV file.
-2. Clean column names and remove duplicates.
-3. Inspect missing values.
-4. Explore numeric distributions.
-5. Review categorical variables.
-6. Check correlations.
-7. Use scatter plots to inspect variable relationships.
-8. Compare groups using boxplots.
-9. Run Random Forest feature selection.
-10. Use selected features for PCA.
-11. Download the cleaned CSV.
-
 ## Notes
 
 This application is intended for exploratory analysis and educational use. Results should not be interpreted as clinical evidence without proper statistical validation, study design, and domain-specific review.
